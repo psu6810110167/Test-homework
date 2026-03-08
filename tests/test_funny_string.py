@@ -14,5 +14,5 @@ class TestFunnyString(unittest.TestCase):
         result = funnyString(text)
         self.assertEqual(result, expected)
 
-if __name__ == '__main__':
+if __name__ == '__main__': # pragma: no cover
     unittest.main()
