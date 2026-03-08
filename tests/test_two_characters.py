@@ -2,7 +2,6 @@ import unittest
 import sys
 import os
 
-# Add the parent directory to sys.path to allow imports from 'src'
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from src.two_characters import alternate
@@ -44,5 +43,5 @@ class TestTwoCharacters(unittest.TestCase):
         result = alternate(text)
         self.assertEqual(result, expected)
 
-if __name__ == '__main__': # pragma: no cover
+if __name__ == '__main__': 
     unittest.main()
