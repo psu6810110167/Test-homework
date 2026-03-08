@@ -31,6 +31,3 @@ class TestGridChallenge(unittest.TestCase):
         expected = "YES"
         result = gridChallenge(grid)
         self.assertEqual(result, expected)
-
-if __name__ == '__main__': 
-    unittest.main()

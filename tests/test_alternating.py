@@ -25,6 +25,3 @@ class TestAlternating(unittest.TestCase):
         expected = 0
         result = alternatingCharacters(text)
         self.assertEqual(result, expected)
-
-if __name__ == '__main__': # pragma: no cover
-    unittest.main()

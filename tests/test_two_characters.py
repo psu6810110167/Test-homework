@@ -19,9 +19,9 @@ class TestTwoCharacters(unittest.TestCase):
         result = alternate(text)
         self.assertEqual(result, expected)
 
-    def test_give_asvkugfiugfasdfghjkl_should_return_0(self):
+    def test_give_asvkugfiugfasdfghjkl_should_return_4(self):
         text = "asvkugfiugfasdfghjkl"
-        expected = 0
+        expected = 4
         result = alternate(text)
         self.assertEqual(result, expected)
         
@@ -42,6 +42,3 @@ class TestTwoCharacters(unittest.TestCase):
         expected = 3
         result = alternate(text)
         self.assertEqual(result, expected)
-
-if __name__ == '__main__': 
-    unittest.main()
